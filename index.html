@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Continental Registration</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        .card {
+            background-color: #111;
+            padding: 40px;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 450px;
+            border: 1px solid #222;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+
+        .title-area h1 {
+            color: #e63946;
+            font-size: 1.8rem;
+            line-height: 1.1;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            color: #e63946;
+            font-size: 0.75rem;
+            margin-top: 10px;
+            display: block;
+            letter-spacing: 2px;
+        }
+
+        .logo-area {
+            text-align: right;
+            color: #888;
+        }
+
+        .logo-area strong {
+            display: block;
+            color: #fff;
+            font-size: 0.9rem;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            color: #666;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        input, select {
+            width: 100%;
+            background-color: transparent;
+            border: 1px solid #333;
+            padding: 12px;
+            color: #fff;
+            border-radius: 4px;
+            outline: none;
+        }
+
+        input:focus, select:focus {
+            border-color: #e63946;
+        }
+
+        .btn {
+            width: 100%;
+            background-color: transparent;
+            border: 1px solid #e63946;
+            color: #e63946;
+            padding: 14px;
+            text-transform: uppercase;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e63946;
+            color: #fff;
+        }
+
+        .input-icon {
+            position: relative;
+        }
+
+        .input-icon::after {
+            content: '🔫';
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 0.8rem;
+            opacity: 0.4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <div class="title-area">
+                <h1>SYSTEM<br>REGISTRATION</h1>
+                <span class="subtitle">— PROFESSIONAL ASSASSIN —</span>
+            </div>
+            <div class="logo-area">
+                <div style="font-size: 1.5rem; margin-bottom: 5px;">🐺</div>
+                <strong>CONTINENTAL</strong>
+                <span style="font-size: 10px;">DIVISION SECHETA</span>
+            </div>
+        </div>
+
+        <form>
+            <div class="form-group">
+                <label>Code Name</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Specialization</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Location</label>
+                <select required>
+                    <option value="" disabled selected></option>
+                    <option value="ny">New York</option>
+                    <option value="rome">Rome</option>
+                    <option value="osaka">Osaka</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Favorite Weapon</label>
+                <div class="input-icon">
+                    <input type="text" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn">Join Continental</button>
+        </form>
+    </div>
+
+</body>
+</html>
